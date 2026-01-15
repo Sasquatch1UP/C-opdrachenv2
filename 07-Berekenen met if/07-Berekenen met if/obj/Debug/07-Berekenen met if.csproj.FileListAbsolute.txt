@@ -1,0 +1,11 @@
+C:\Users\quint\source\repos\07-Berekenen met if\07-Berekenen met if\bin\Debug\07-Berekenen met if.exe.config
+C:\Users\quint\source\repos\07-Berekenen met if\07-Berekenen met if\bin\Debug\07-Berekenen met if.exe
+C:\Users\quint\source\repos\07-Berekenen met if\07-Berekenen met if\bin\Debug\07-Berekenen met if.pdb
+C:\Users\quint\source\repos\07-Berekenen met if\07-Berekenen met if\obj\Debug\07-Berekenen met if.csproj.AssemblyReference.cache
+C:\Users\quint\source\repos\07-Berekenen met if\07-Berekenen met if\obj\Debug\_07_Berekenen_met_if.Form1.resources
+C:\Users\quint\source\repos\07-Berekenen met if\07-Berekenen met if\obj\Debug\_07_Berekenen_met_if.Properties.Resources.resources
+C:\Users\quint\source\repos\07-Berekenen met if\07-Berekenen met if\obj\Debug\07-Berekenen met if.csproj.GenerateResource.cache
+C:\Users\quint\source\repos\07-Berekenen met if\07-Berekenen met if\obj\Debug\07-Berekenen met if.csproj.CoreCompileInputs.cache
+C:\Users\quint\source\repos\07-Berekenen met if\07-Berekenen met if\obj\Debug\07-Berekenen met if.exe
+C:\Users\quint\source\repos\07-Berekenen met if\07-Berekenen met if\obj\Debug\07-Berekenen met if.pdb
+C:\Users\quint\source\repos\07-Berekenen met if\07-Berekenen met if\obj\Debug\07-Berekenen met if.exe.config

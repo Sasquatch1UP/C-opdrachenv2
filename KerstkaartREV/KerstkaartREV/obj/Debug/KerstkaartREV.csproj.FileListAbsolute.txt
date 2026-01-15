@@ -1,0 +1,11 @@
+C:\Users\quint\source\repos\KerstkaartREV\KerstkaartREV\obj\Debug\KerstkaartREV.csproj.AssemblyReference.cache
+C:\Users\quint\source\repos\KerstkaartREV\KerstkaartREV\obj\Debug\KerstkaartREV.Form1.resources
+C:\Users\quint\source\repos\KerstkaartREV\KerstkaartREV\obj\Debug\KerstkaartREV.Properties.Resources.resources
+C:\Users\quint\source\repos\KerstkaartREV\KerstkaartREV\obj\Debug\KerstkaartREV.csproj.GenerateResource.cache
+C:\Users\quint\source\repos\KerstkaartREV\KerstkaartREV\obj\Debug\KerstkaartREV.csproj.CoreCompileInputs.cache
+C:\Users\quint\source\repos\KerstkaartREV\KerstkaartREV\bin\Debug\KerstkaartREV.exe.config
+C:\Users\quint\source\repos\KerstkaartREV\KerstkaartREV\bin\Debug\KerstkaartREV.exe
+C:\Users\quint\source\repos\KerstkaartREV\KerstkaartREV\bin\Debug\KerstkaartREV.pdb
+C:\Users\quint\source\repos\KerstkaartREV\KerstkaartREV\obj\Debug\KerstkaartREV.exe
+C:\Users\quint\source\repos\KerstkaartREV\KerstkaartREV\obj\Debug\KerstkaartREV.pdb
+C:\Users\quint\source\repos\KerstkaartREV\KerstkaartREV\obj\Debug\KerstkaartREV.exe.config

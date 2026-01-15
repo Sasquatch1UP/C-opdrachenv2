@@ -1,0 +1,16 @@
+C:\Users\quint\source\repos\03 mudi project\03 mudi project\bin\Debug\03 mudi project.exe.config
+C:\Users\quint\source\repos\03 mudi project\03 mudi project\bin\Debug\03 mudi project.exe
+C:\Users\quint\source\repos\03 mudi project\03 mudi project\bin\Debug\03 mudi project.pdb
+C:\Users\quint\source\repos\03 mudi project\03 mudi project\obj\Debug\03 mudi project.csproj.AssemblyReference.cache
+C:\Users\quint\source\repos\03 mudi project\03 mudi project\obj\Debug\MainWindow.g.cs
+C:\Users\quint\source\repos\03 mudi project\03 mudi project\obj\Debug\App.g.cs
+C:\Users\quint\source\repos\03 mudi project\03 mudi project\obj\Debug\03 mudi project_MarkupCompile.cache
+C:\Users\quint\source\repos\03 mudi project\03 mudi project\obj\Debug\03 mudi project_MarkupCompile.lref
+C:\Users\quint\source\repos\03 mudi project\03 mudi project\obj\Debug\MainWindow.baml
+C:\Users\quint\source\repos\03 mudi project\03 mudi project\obj\Debug\03 mudi project.g.resources
+C:\Users\quint\source\repos\03 mudi project\03 mudi project\obj\Debug\_03_mudi_project.Properties.Resources.resources
+C:\Users\quint\source\repos\03 mudi project\03 mudi project\obj\Debug\03 mudi project.csproj.GenerateResource.cache
+C:\Users\quint\source\repos\03 mudi project\03 mudi project\obj\Debug\03 mudi project.csproj.CoreCompileInputs.cache
+C:\Users\quint\source\repos\03 mudi project\03 mudi project\obj\Debug\03 mudi project.exe
+C:\Users\quint\source\repos\03 mudi project\03 mudi project\obj\Debug\03 mudi project.pdb
+C:\Users\quint\source\repos\03 mudi project\03 mudi project\obj\Debug\03 mudi project.exe.config

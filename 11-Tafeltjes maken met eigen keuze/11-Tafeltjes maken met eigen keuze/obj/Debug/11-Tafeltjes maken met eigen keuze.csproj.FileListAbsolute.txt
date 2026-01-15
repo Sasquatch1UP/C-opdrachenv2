@@ -1,0 +1,11 @@
+C:\Users\quint\source\repos\11-Tafeltjes maken met eigen keuze\11-Tafeltjes maken met eigen keuze\bin\Debug\11-Tafeltjes maken met eigen keuze.exe.config
+C:\Users\quint\source\repos\11-Tafeltjes maken met eigen keuze\11-Tafeltjes maken met eigen keuze\bin\Debug\11-Tafeltjes maken met eigen keuze.exe
+C:\Users\quint\source\repos\11-Tafeltjes maken met eigen keuze\11-Tafeltjes maken met eigen keuze\bin\Debug\11-Tafeltjes maken met eigen keuze.pdb
+C:\Users\quint\source\repos\11-Tafeltjes maken met eigen keuze\11-Tafeltjes maken met eigen keuze\obj\Debug\11-Tafeltjes maken met eigen keuze.csproj.AssemblyReference.cache
+C:\Users\quint\source\repos\11-Tafeltjes maken met eigen keuze\11-Tafeltjes maken met eigen keuze\obj\Debug\_11_Tafeltjes_maken_met_eigen_keuze.Form1.resources
+C:\Users\quint\source\repos\11-Tafeltjes maken met eigen keuze\11-Tafeltjes maken met eigen keuze\obj\Debug\_11_Tafeltjes_maken_met_eigen_keuze.Properties.Resources.resources
+C:\Users\quint\source\repos\11-Tafeltjes maken met eigen keuze\11-Tafeltjes maken met eigen keuze\obj\Debug\11-Tafeltjes maken met eigen keuze.csproj.GenerateResource.cache
+C:\Users\quint\source\repos\11-Tafeltjes maken met eigen keuze\11-Tafeltjes maken met eigen keuze\obj\Debug\11-Tafeltjes maken met eigen keuze.csproj.CoreCompileInputs.cache
+C:\Users\quint\source\repos\11-Tafeltjes maken met eigen keuze\11-Tafeltjes maken met eigen keuze\obj\Debug\11-Tafeltjes maken met eigen keuze.exe
+C:\Users\quint\source\repos\11-Tafeltjes maken met eigen keuze\11-Tafeltjes maken met eigen keuze\obj\Debug\11-Tafeltjes maken met eigen keuze.pdb
+C:\Users\quint\source\repos\11-Tafeltjes maken met eigen keuze\11-Tafeltjes maken met eigen keuze\obj\Debug\11-Tafeltjes maken met eigen keuze.exe.config

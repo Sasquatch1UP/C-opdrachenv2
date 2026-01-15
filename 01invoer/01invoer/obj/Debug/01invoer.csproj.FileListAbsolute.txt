@@ -1,0 +1,16 @@
+C:\Users\quint\source\repos\01invoer\01invoer\obj\Debug\01invoer.csproj.AssemblyReference.cache
+C:\Users\quint\source\repos\01invoer\01invoer\obj\Debug\MainWindow.g.cs
+C:\Users\quint\source\repos\01invoer\01invoer\obj\Debug\App.g.cs
+C:\Users\quint\source\repos\01invoer\01invoer\obj\Debug\01invoer_MarkupCompile.cache
+C:\Users\quint\source\repos\01invoer\01invoer\obj\Debug\01invoer_MarkupCompile.lref
+C:\Users\quint\source\repos\01invoer\01invoer\bin\Debug\01invoer.exe.config
+C:\Users\quint\source\repos\01invoer\01invoer\bin\Debug\01invoer.exe
+C:\Users\quint\source\repos\01invoer\01invoer\bin\Debug\01invoer.pdb
+C:\Users\quint\source\repos\01invoer\01invoer\obj\Debug\MainWindow.baml
+C:\Users\quint\source\repos\01invoer\01invoer\obj\Debug\01invoer.g.resources
+C:\Users\quint\source\repos\01invoer\01invoer\obj\Debug\_01invoer.Properties.Resources.resources
+C:\Users\quint\source\repos\01invoer\01invoer\obj\Debug\01invoer.csproj.GenerateResource.cache
+C:\Users\quint\source\repos\01invoer\01invoer\obj\Debug\01invoer.csproj.CoreCompileInputs.cache
+C:\Users\quint\source\repos\01invoer\01invoer\obj\Debug\01invoer.exe
+C:\Users\quint\source\repos\01invoer\01invoer\obj\Debug\01invoer.pdb
+C:\Users\quint\source\repos\01invoer\01invoer\obj\Debug\01invoer.exe.config

@@ -1,0 +1,11 @@
+C:\Users\quint\source\repos\09 met for de tafeltjes van 10 schrijven\09 met for de tafeltjes van 10 schrijven\obj\Debug\09 met for de tafeltjes van 10 schrijven.csproj.AssemblyReference.cache
+C:\Users\quint\source\repos\09 met for de tafeltjes van 10 schrijven\09 met for de tafeltjes van 10 schrijven\obj\Debug\_09_met_for_de_tafeltjes_van_10_schrijven.Form1.resources
+C:\Users\quint\source\repos\09 met for de tafeltjes van 10 schrijven\09 met for de tafeltjes van 10 schrijven\obj\Debug\_09_met_for_de_tafeltjes_van_10_schrijven.Properties.Resources.resources
+C:\Users\quint\source\repos\09 met for de tafeltjes van 10 schrijven\09 met for de tafeltjes van 10 schrijven\obj\Debug\09 met for de tafeltjes van 10 schrijven.csproj.GenerateResource.cache
+C:\Users\quint\source\repos\09 met for de tafeltjes van 10 schrijven\09 met for de tafeltjes van 10 schrijven\obj\Debug\09 met for de tafeltjes van 10 schrijven.csproj.CoreCompileInputs.cache
+C:\Users\quint\source\repos\09 met for de tafeltjes van 10 schrijven\09 met for de tafeltjes van 10 schrijven\bin\Debug\09 met for de tafeltjes van 10 schrijven.exe.config
+C:\Users\quint\source\repos\09 met for de tafeltjes van 10 schrijven\09 met for de tafeltjes van 10 schrijven\bin\Debug\09 met for de tafeltjes van 10 schrijven.exe
+C:\Users\quint\source\repos\09 met for de tafeltjes van 10 schrijven\09 met for de tafeltjes van 10 schrijven\bin\Debug\09 met for de tafeltjes van 10 schrijven.pdb
+C:\Users\quint\source\repos\09 met for de tafeltjes van 10 schrijven\09 met for de tafeltjes van 10 schrijven\obj\Debug\09 met for de tafeltjes van 10 schrijven.exe
+C:\Users\quint\source\repos\09 met for de tafeltjes van 10 schrijven\09 met for de tafeltjes van 10 schrijven\obj\Debug\09 met for de tafeltjes van 10 schrijven.pdb
+C:\Users\quint\source\repos\09 met for de tafeltjes van 10 schrijven\09 met for de tafeltjes van 10 schrijven\obj\Debug\09 met for de tafeltjes van 10 schrijven.exe.config

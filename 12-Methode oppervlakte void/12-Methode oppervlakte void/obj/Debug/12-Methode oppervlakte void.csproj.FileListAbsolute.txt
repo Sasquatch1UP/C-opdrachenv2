@@ -1,0 +1,11 @@
+C:\Users\quint\source\repos\12-Methode oppervlakte void\12-Methode oppervlakte void\bin\Debug\12-Methode oppervlakte void.exe.config
+C:\Users\quint\source\repos\12-Methode oppervlakte void\12-Methode oppervlakte void\bin\Debug\12-Methode oppervlakte void.exe
+C:\Users\quint\source\repos\12-Methode oppervlakte void\12-Methode oppervlakte void\bin\Debug\12-Methode oppervlakte void.pdb
+C:\Users\quint\source\repos\12-Methode oppervlakte void\12-Methode oppervlakte void\obj\Debug\12-Methode oppervlakte void.csproj.AssemblyReference.cache
+C:\Users\quint\source\repos\12-Methode oppervlakte void\12-Methode oppervlakte void\obj\Debug\_12_Methode_oppervlakte_void.Form1.resources
+C:\Users\quint\source\repos\12-Methode oppervlakte void\12-Methode oppervlakte void\obj\Debug\_12_Methode_oppervlakte_void.Properties.Resources.resources
+C:\Users\quint\source\repos\12-Methode oppervlakte void\12-Methode oppervlakte void\obj\Debug\12-Methode oppervlakte void.csproj.GenerateResource.cache
+C:\Users\quint\source\repos\12-Methode oppervlakte void\12-Methode oppervlakte void\obj\Debug\12-Methode oppervlakte void.csproj.CoreCompileInputs.cache
+C:\Users\quint\source\repos\12-Methode oppervlakte void\12-Methode oppervlakte void\obj\Debug\12-Methode oppervlakte void.exe
+C:\Users\quint\source\repos\12-Methode oppervlakte void\12-Methode oppervlakte void\obj\Debug\12-Methode oppervlakte void.pdb
+C:\Users\quint\source\repos\12-Methode oppervlakte void\12-Methode oppervlakte void\obj\Debug\12-Methode oppervlakte void.exe.config

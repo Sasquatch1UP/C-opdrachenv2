@@ -1,0 +1,11 @@
+C:\Users\quint\source\repos\14-Methode Omtrek\14-Methode Omtrek\bin\Debug\14-Methode Omtrek.exe.config
+C:\Users\quint\source\repos\14-Methode Omtrek\14-Methode Omtrek\bin\Debug\14-Methode Omtrek.exe
+C:\Users\quint\source\repos\14-Methode Omtrek\14-Methode Omtrek\bin\Debug\14-Methode Omtrek.pdb
+C:\Users\quint\source\repos\14-Methode Omtrek\14-Methode Omtrek\obj\Debug\14-Methode Omtrek.csproj.AssemblyReference.cache
+C:\Users\quint\source\repos\14-Methode Omtrek\14-Methode Omtrek\obj\Debug\_14_Methode_Omtrek.Form1.resources
+C:\Users\quint\source\repos\14-Methode Omtrek\14-Methode Omtrek\obj\Debug\_14_Methode_Omtrek.Properties.Resources.resources
+C:\Users\quint\source\repos\14-Methode Omtrek\14-Methode Omtrek\obj\Debug\14-Methode Omtrek.csproj.GenerateResource.cache
+C:\Users\quint\source\repos\14-Methode Omtrek\14-Methode Omtrek\obj\Debug\14-Methode Omtrek.csproj.CoreCompileInputs.cache
+C:\Users\quint\source\repos\14-Methode Omtrek\14-Methode Omtrek\obj\Debug\14-Methode Omtrek.exe
+C:\Users\quint\source\repos\14-Methode Omtrek\14-Methode Omtrek\obj\Debug\14-Methode Omtrek.pdb
+C:\Users\quint\source\repos\14-Methode Omtrek\14-Methode Omtrek\obj\Debug\14-Methode Omtrek.exe.config

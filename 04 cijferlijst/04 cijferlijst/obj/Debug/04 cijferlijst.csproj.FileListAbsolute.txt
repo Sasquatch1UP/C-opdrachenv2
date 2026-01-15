@@ -1,0 +1,16 @@
+C:\Users\quint\source\repos\04 cijferlijst\04 cijferlijst\obj\Debug\04 cijferlijst.csproj.AssemblyReference.cache
+C:\Users\quint\source\repos\04 cijferlijst\04 cijferlijst\obj\Debug\MainWindow.g.cs
+C:\Users\quint\source\repos\04 cijferlijst\04 cijferlijst\obj\Debug\App.g.cs
+C:\Users\quint\source\repos\04 cijferlijst\04 cijferlijst\obj\Debug\04 cijferlijst_MarkupCompile.cache
+C:\Users\quint\source\repos\04 cijferlijst\04 cijferlijst\obj\Debug\04 cijferlijst_MarkupCompile.lref
+C:\Users\quint\source\repos\04 cijferlijst\04 cijferlijst\bin\Debug\04 cijferlijst.exe.config
+C:\Users\quint\source\repos\04 cijferlijst\04 cijferlijst\bin\Debug\04 cijferlijst.exe
+C:\Users\quint\source\repos\04 cijferlijst\04 cijferlijst\bin\Debug\04 cijferlijst.pdb
+C:\Users\quint\source\repos\04 cijferlijst\04 cijferlijst\obj\Debug\MainWindow.baml
+C:\Users\quint\source\repos\04 cijferlijst\04 cijferlijst\obj\Debug\04 cijferlijst.g.resources
+C:\Users\quint\source\repos\04 cijferlijst\04 cijferlijst\obj\Debug\_04_cijferlijst.Properties.Resources.resources
+C:\Users\quint\source\repos\04 cijferlijst\04 cijferlijst\obj\Debug\04 cijferlijst.csproj.GenerateResource.cache
+C:\Users\quint\source\repos\04 cijferlijst\04 cijferlijst\obj\Debug\04 cijferlijst.csproj.CoreCompileInputs.cache
+C:\Users\quint\source\repos\04 cijferlijst\04 cijferlijst\obj\Debug\04 cijferlijst.exe
+C:\Users\quint\source\repos\04 cijferlijst\04 cijferlijst\obj\Debug\04 cijferlijst.pdb
+C:\Users\quint\source\repos\04 cijferlijst\04 cijferlijst\obj\Debug\04 cijferlijst.exe.config

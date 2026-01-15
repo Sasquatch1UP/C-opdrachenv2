@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "02 Berekeningen", "02 Berekeningen\02 Berekeningen.csproj", "{F3659523-0EBF-48A5-A9C6-43C99F1B99CE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F3659523-0EBF-48A5-A9C6-43C99F1B99CE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F3659523-0EBF-48A5-A9C6-43C99F1B99CE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F3659523-0EBF-48A5-A9C6-43C99F1B99CE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F3659523-0EBF-48A5-A9C6-43C99F1B99CE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3C6B2387-4106-4D3C-AF7E-AD66FAB7034A}
+	EndGlobalSection
+EndGlobal

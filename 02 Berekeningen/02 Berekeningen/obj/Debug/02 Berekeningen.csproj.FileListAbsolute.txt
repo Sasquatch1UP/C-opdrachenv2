@@ -1,0 +1,11 @@
+C:\Users\quint\source\repos\02 Berekeningen\02 Berekeningen\bin\Debug\02 Berekeningen.exe.config
+C:\Users\quint\source\repos\02 Berekeningen\02 Berekeningen\bin\Debug\02 Berekeningen.exe
+C:\Users\quint\source\repos\02 Berekeningen\02 Berekeningen\bin\Debug\02 Berekeningen.pdb
+C:\Users\quint\source\repos\02 Berekeningen\02 Berekeningen\obj\Debug\02 Berekeningen.csproj.AssemblyReference.cache
+C:\Users\quint\source\repos\02 Berekeningen\02 Berekeningen\obj\Debug\_02_Berekeningen.Form1.resources
+C:\Users\quint\source\repos\02 Berekeningen\02 Berekeningen\obj\Debug\_02_Berekeningen.Properties.Resources.resources
+C:\Users\quint\source\repos\02 Berekeningen\02 Berekeningen\obj\Debug\02 Berekeningen.csproj.GenerateResource.cache
+C:\Users\quint\source\repos\02 Berekeningen\02 Berekeningen\obj\Debug\02 Berekeningen.csproj.CoreCompileInputs.cache
+C:\Users\quint\source\repos\02 Berekeningen\02 Berekeningen\obj\Debug\02 Berekeningen.exe
+C:\Users\quint\source\repos\02 Berekeningen\02 Berekeningen\obj\Debug\02 Berekeningen.pdb
+C:\Users\quint\source\repos\02 Berekeningen\02 Berekeningen\obj\Debug\02 Berekeningen.exe.config

@@ -1,0 +1,11 @@
+C:\Users\quint\source\repos\15 Methode Getallen\15 Methode Getallen\bin\Debug\15 Methode Getallen.exe.config
+C:\Users\quint\source\repos\15 Methode Getallen\15 Methode Getallen\bin\Debug\15 Methode Getallen.exe
+C:\Users\quint\source\repos\15 Methode Getallen\15 Methode Getallen\bin\Debug\15 Methode Getallen.pdb
+C:\Users\quint\source\repos\15 Methode Getallen\15 Methode Getallen\obj\Debug\15 Methode Getallen.csproj.AssemblyReference.cache
+C:\Users\quint\source\repos\15 Methode Getallen\15 Methode Getallen\obj\Debug\_15_Methode_Getallen.Form1.resources
+C:\Users\quint\source\repos\15 Methode Getallen\15 Methode Getallen\obj\Debug\_15_Methode_Getallen.Properties.Resources.resources
+C:\Users\quint\source\repos\15 Methode Getallen\15 Methode Getallen\obj\Debug\15 Methode Getallen.csproj.GenerateResource.cache
+C:\Users\quint\source\repos\15 Methode Getallen\15 Methode Getallen\obj\Debug\15 Methode Getallen.csproj.CoreCompileInputs.cache
+C:\Users\quint\source\repos\15 Methode Getallen\15 Methode Getallen\obj\Debug\15 Methode Getallen.exe
+C:\Users\quint\source\repos\15 Methode Getallen\15 Methode Getallen\obj\Debug\15 Methode Getallen.pdb
+C:\Users\quint\source\repos\15 Methode Getallen\15 Methode Getallen\obj\Debug\15 Methode Getallen.exe.config

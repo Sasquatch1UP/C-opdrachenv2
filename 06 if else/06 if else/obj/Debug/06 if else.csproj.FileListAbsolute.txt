@@ -1,0 +1,11 @@
+C:\Users\quint\source\repos\06 if else\06 if else\bin\Debug\06 if else.exe.config
+C:\Users\quint\source\repos\06 if else\06 if else\bin\Debug\06 if else.exe
+C:\Users\quint\source\repos\06 if else\06 if else\bin\Debug\06 if else.pdb
+C:\Users\quint\source\repos\06 if else\06 if else\obj\Debug\06 if else.csproj.AssemblyReference.cache
+C:\Users\quint\source\repos\06 if else\06 if else\obj\Debug\_06_if_else.Form1.resources
+C:\Users\quint\source\repos\06 if else\06 if else\obj\Debug\_06_if_else.Properties.Resources.resources
+C:\Users\quint\source\repos\06 if else\06 if else\obj\Debug\06 if else.csproj.GenerateResource.cache
+C:\Users\quint\source\repos\06 if else\06 if else\obj\Debug\06 if else.csproj.CoreCompileInputs.cache
+C:\Users\quint\source\repos\06 if else\06 if else\obj\Debug\06 if else.exe
+C:\Users\quint\source\repos\06 if else\06 if else\obj\Debug\06 if else.pdb
+C:\Users\quint\source\repos\06 if else\06 if else\obj\Debug\06 if else.exe.config

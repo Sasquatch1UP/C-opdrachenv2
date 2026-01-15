@@ -1,0 +1,11 @@
+C:\Users\quint\source\repos\08 maanden Switch\08 maanden Switch\bin\Debug\08 maanden Switch.exe.config
+C:\Users\quint\source\repos\08 maanden Switch\08 maanden Switch\bin\Debug\08 maanden Switch.exe
+C:\Users\quint\source\repos\08 maanden Switch\08 maanden Switch\bin\Debug\08 maanden Switch.pdb
+C:\Users\quint\source\repos\08 maanden Switch\08 maanden Switch\obj\Debug\08 maanden Switch.csproj.AssemblyReference.cache
+C:\Users\quint\source\repos\08 maanden Switch\08 maanden Switch\obj\Debug\_08_maanden_Switch.Form1.resources
+C:\Users\quint\source\repos\08 maanden Switch\08 maanden Switch\obj\Debug\_08_maanden_Switch.Properties.Resources.resources
+C:\Users\quint\source\repos\08 maanden Switch\08 maanden Switch\obj\Debug\08 maanden Switch.csproj.GenerateResource.cache
+C:\Users\quint\source\repos\08 maanden Switch\08 maanden Switch\obj\Debug\08 maanden Switch.csproj.CoreCompileInputs.cache
+C:\Users\quint\source\repos\08 maanden Switch\08 maanden Switch\obj\Debug\08 maanden Switch.exe
+C:\Users\quint\source\repos\08 maanden Switch\08 maanden Switch\obj\Debug\08 maanden Switch.pdb
+C:\Users\quint\source\repos\08 maanden Switch\08 maanden Switch\obj\Debug\08 maanden Switch.exe.config

@@ -1,0 +1,11 @@
+C:\Users\quint\source\repos\13-Methode oppervlakte (parameters)\13-Methode oppervlakte (parameters)\bin\Debug\13-Methode oppervlakte (parameters).exe.config
+C:\Users\quint\source\repos\13-Methode oppervlakte (parameters)\13-Methode oppervlakte (parameters)\bin\Debug\13-Methode oppervlakte (parameters).exe
+C:\Users\quint\source\repos\13-Methode oppervlakte (parameters)\13-Methode oppervlakte (parameters)\bin\Debug\13-Methode oppervlakte (parameters).pdb
+C:\Users\quint\source\repos\13-Methode oppervlakte (parameters)\13-Methode oppervlakte (parameters)\obj\Debug\13-Methode oppervlakte (parameters).csproj.AssemblyReference.cache
+C:\Users\quint\source\repos\13-Methode oppervlakte (parameters)\13-Methode oppervlakte (parameters)\obj\Debug\_13_Methode_oppervlakte__parameters_.Form1.resources
+C:\Users\quint\source\repos\13-Methode oppervlakte (parameters)\13-Methode oppervlakte (parameters)\obj\Debug\_13_Methode_oppervlakte__parameters_.Properties.Resources.resources
+C:\Users\quint\source\repos\13-Methode oppervlakte (parameters)\13-Methode oppervlakte (parameters)\obj\Debug\13-Methode oppervlakte (parameters).csproj.GenerateResource.cache
+C:\Users\quint\source\repos\13-Methode oppervlakte (parameters)\13-Methode oppervlakte (parameters)\obj\Debug\13-Methode oppervlakte (parameters).csproj.CoreCompileInputs.cache
+C:\Users\quint\source\repos\13-Methode oppervlakte (parameters)\13-Methode oppervlakte (parameters)\obj\Debug\13-Methode oppervlakte (parameters).exe
+C:\Users\quint\source\repos\13-Methode oppervlakte (parameters)\13-Methode oppervlakte (parameters)\obj\Debug\13-Methode oppervlakte (parameters).pdb
+C:\Users\quint\source\repos\13-Methode oppervlakte (parameters)\13-Methode oppervlakte (parameters)\obj\Debug\13-Methode oppervlakte (parameters).exe.config

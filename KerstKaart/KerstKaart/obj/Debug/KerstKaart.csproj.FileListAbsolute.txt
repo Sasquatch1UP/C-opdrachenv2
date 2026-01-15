@@ -1,0 +1,11 @@
+C:\Users\quint\source\repos\KerstKaart\KerstKaart\bin\Debug\KerstKaart.exe.config
+C:\Users\quint\source\repos\KerstKaart\KerstKaart\bin\Debug\KerstKaart.exe
+C:\Users\quint\source\repos\KerstKaart\KerstKaart\bin\Debug\KerstKaart.pdb
+C:\Users\quint\source\repos\KerstKaart\KerstKaart\obj\Debug\KerstKaart.csproj.AssemblyReference.cache
+C:\Users\quint\source\repos\KerstKaart\KerstKaart\obj\Debug\KerstKaart.Form1.resources
+C:\Users\quint\source\repos\KerstKaart\KerstKaart\obj\Debug\KerstKaart.Properties.Resources.resources
+C:\Users\quint\source\repos\KerstKaart\KerstKaart\obj\Debug\KerstKaart.csproj.GenerateResource.cache
+C:\Users\quint\source\repos\KerstKaart\KerstKaart\obj\Debug\KerstKaart.csproj.CoreCompileInputs.cache
+C:\Users\quint\source\repos\KerstKaart\KerstKaart\obj\Debug\KerstKaart.exe
+C:\Users\quint\source\repos\KerstKaart\KerstKaart\obj\Debug\KerstKaart.pdb
+C:\Users\quint\source\repos\KerstKaart\KerstKaart\obj\Debug\KerstKaart.exe.config

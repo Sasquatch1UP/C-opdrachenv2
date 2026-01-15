@@ -1,0 +1,11 @@
+C:\Users\quint\source\repos\05 Berekenen\05 Berekenen\bin\Debug\05 Berekenen.exe.config
+C:\Users\quint\source\repos\05 Berekenen\05 Berekenen\bin\Debug\05 Berekenen.exe
+C:\Users\quint\source\repos\05 Berekenen\05 Berekenen\bin\Debug\05 Berekenen.pdb
+C:\Users\quint\source\repos\05 Berekenen\05 Berekenen\obj\Debug\05 Berekenen.csproj.AssemblyReference.cache
+C:\Users\quint\source\repos\05 Berekenen\05 Berekenen\obj\Debug\_05_Berekenen.Form1.resources
+C:\Users\quint\source\repos\05 Berekenen\05 Berekenen\obj\Debug\_05_Berekenen.Properties.Resources.resources
+C:\Users\quint\source\repos\05 Berekenen\05 Berekenen\obj\Debug\05 Berekenen.csproj.GenerateResource.cache
+C:\Users\quint\source\repos\05 Berekenen\05 Berekenen\obj\Debug\05 Berekenen.csproj.CoreCompileInputs.cache
+C:\Users\quint\source\repos\05 Berekenen\05 Berekenen\obj\Debug\05 Berekenen.exe
+C:\Users\quint\source\repos\05 Berekenen\05 Berekenen\obj\Debug\05 Berekenen.pdb
+C:\Users\quint\source\repos\05 Berekenen\05 Berekenen\obj\Debug\05 Berekenen.exe.config
